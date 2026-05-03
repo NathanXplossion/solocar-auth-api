@@ -1,0 +1,5 @@
+com\solocar\api\repository\UsuarioRepository.class
+com\solocar\api\controller\AuthController.class
+com\solocar\api\model\Usuario.class
+com\solocar\api\service\AuthService.class
+com\solocar\api\AuthApplication.class
